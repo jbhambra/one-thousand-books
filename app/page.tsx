@@ -13,7 +13,6 @@ export default function Home() {
               <Typography variant="h3">What 5 books should we read next this week? This week's theme is Halloween</Typography>
           <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
             Next recommendation are as follows:
-
           </p>
         </div>
         <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">

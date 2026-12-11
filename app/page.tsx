@@ -33,7 +33,7 @@ export default function Home() {
             </span>
           </h1>
           <p className="hero-sub">
-            Next recommendation are as follows:
+            Next reads listed for inspiration, easy reading levels first.
           </p>
             Spooky Halloween
 

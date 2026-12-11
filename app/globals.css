@@ -4,6 +4,13 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --accent: light-dark(#e8592a, #ff8a5c);
+  --temp-warm: light-dark(#f2742b, #fb923c);
+  --sun: light-dark(#f5a524, #fbbf24);
+
+
+
+
 }
 .dark {
   --background: black;

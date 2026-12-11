@@ -10,9 +10,7 @@ import { Navbar } from "./components/navbar";
 
 
 export default function Home() {
-
     const [isOpen, setIsOpen] = useState(false);
-
 
   return (
     <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
@@ -28,14 +26,14 @@ export default function Home() {
             </div>
           </div>
           <h1 className="hero-title">
-            What 5 books should we read next this week? This week's theme is Halloween
+            Which books are worth reading
             <br />
             <span className="hero-title-accent">
-              offset
+              this weekend?
             </span>
           </h1>
           <p className="hero-sub">
-            Next recommendation are as follows:
+            Next reads listed for inspiration, easy reading levels first.
           </p>
             Spooky Halloween
 

@@ -96,10 +96,15 @@
 }
 
 .hero-title-accent {
-  background: linear-gradient(90deg, var(--accent), var(--temp-warm) 60%, var(--sun));
+  /* background: linear-gradient(90deg, var(--accent), var(--temp-warm) 60%, var(--sun));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  */
+  font-size: 72px;
+  background: -webkit-linear-gradient(#0c0a98, #ee070c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero-sub {
